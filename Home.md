@@ -15,4 +15,5 @@ Proposta de software: Leitor de Tela/Texto;
 5. O software deve ser personalizável e capaz de ler a tela e os textos em todos aplicativos, sites e tipos de documentos, com a pronúncia adequada ao idioma escolhido;
 
 6. Problemas com a pronúncia, falha ao ler algum documento, leitura rápida ou lenta demais;
-[verde simples modelo de negócios Pôster.pdf](https://github.com/PedroHMFernandes/Desenvolvimento-de-Sistemas/files/14438994/verde.simples.modelo.de.negocios.Poster.pdf)
+
+![DesenvolvimentoDeSistemas](https://github.com/PedroHMFernandes/Desenvolvimento-de-Sistemas/assets/134298800/d98138b0-d65f-4b4a-8eb2-eb8e3041a192)
