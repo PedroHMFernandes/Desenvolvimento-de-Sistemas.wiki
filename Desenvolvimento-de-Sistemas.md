@@ -1,13 +1,13 @@
 # Desenvolvimento de Sistemas
-Pedro Henrique Mansano Fernandes; TIA: 10388037; E-mail: pedrovosvisk10@gmail.com
+Pedro Henrique Mansano Fernandes; RA: 10388037; E-mail: pedrovosvisk10@gmail.com
 
-Guilherme Soares Santos; TIA: 10417694; E-mail: davidpan20040106@gmail.com
+Guilherme Soares Santos; RA: 10417694; E-mail: davidpan20040106@gmail.com
 
-David Pan; TIA: 10417694; E-mail: 42303885@mackenzista.com.br
+David Pan; RA: 10417694; E-mail: 42303885@mackenzista.com.br
 
-Luana Xin Yi Wu; TIA: 10418571; E-mail: luanawu1201@gmail.com
+Luana Xin Yi Wu; RA: 10418571; E-mail: luanawu1201@gmail.com
 
-## Proposta de software: Leitor de Tela/Texto;
+## Proposta de software: Compra ingressos online.
 1. Os leitores de telas atuais, em geral, não possuem uma grande qualidade na leitura e são focados para pessoas que possuem deficiência visual, enquanto os leitores de texto que têm melhores leituras são restritos a alguns aplicativos; 
 
 2. Acessibilidade,  melhoria na experiência do usuário, aplicações profissionais e educacionais;
