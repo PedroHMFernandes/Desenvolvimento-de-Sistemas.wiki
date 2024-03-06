@@ -11,7 +11,7 @@ Luana Xin Yi Wu; RA: 10418571; E-mail: luanawu1201@gmail.com
 
 ### 1. O problema ou oportunidade percebida:
 
-Mesmo com a existência de plataformas de venda de ingressos online já consolidadas e disseminadas, ainda há oportunidades significativas para melhorias e inovações nesse mercado. A oportunidade percebida reside na possibilidade de oferecer uma experiência mais personalizada, conveniente e diferenciada para os usuários, superando as limitações e os pontos fracos das plataformas existentes. Isso pode incluir a introdução de novos recursos tecnológicos, aprimoramento da usabilidade, aumento da transparência nos preços e **taxas*. Essa oportunidade é impulsionada pela demanda contínua dos consumidores por entretenimento e eventos culturais, aliada ao avanço tecnológico e à crescente digitalização de diversos setores da sociedade.
+Mesmo com a existência de plataformas de venda de ingressos online já consolidadas e disseminadas, ainda há oportunidades significativas para melhorias e inovações nesse mercado. A oportunidade percebida reside na possibilidade de oferecer uma experiência mais personalizada, conveniente e diferenciada para os usuários, superando as limitações e os pontos fracos das plataformas existentes. Isso pode incluir a introdução de novos recursos tecnológicos, aprimoramento da usabilidade, aumento da transparência nos preços e **taxas**. Essa oportunidade é impulsionada pela demanda contínua dos consumidores por entretenimento e eventos culturais, aliada ao avanço tecnológico e à crescente digitalização de diversos setores da sociedade.
 
 ### 2. A razão ou justificativa para esta demanda:
 
