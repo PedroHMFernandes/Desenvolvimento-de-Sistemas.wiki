@@ -7,17 +7,34 @@ David Pan; RA: 10417694; E-mail: 42303885@mackenzista.com.br
 
 Luana Xin Yi Wu; RA: 10418571; E-mail: luanawu1201@gmail.com
 
-## Compra de ingressos online.
-1. Os leitores de telas atuais, em geral, não possuem uma grande qualidade na leitura e são focados para pessoas que possuem deficiência visual, enquanto os leitores de texto que têm melhores leituras são restritos a alguns aplicativos; 
+## Plataforma de compra de ingressos online.
 
-2. Acessibilidade,  melhoria na experiência do usuário, aplicações profissionais e educacionais;
+### 1. O problema ou oportunidade percebida:
 
-3. A proposta deste software oferece ao usuário um leitor de tela que é capaz de ser personalizado e atender melhor a sua demanda, oferecendo uma boa pronúncia na leitura e a capacidade de ler das mais variadas fontes;
+O problema percebido é a dificuldade e inconveniência enfrentadas pelos consumidores ao adquirir ingressos para eventos. O processo tradicional de compra de ingressos pode ser demorado, envolvendo filas físicas ou dificuldades para acessar e entender os sistemas de venda existentes. Além disso, pode haver problemas de disponibilidade de ingressos e de transparência nas informações sobre preços e assentos.
 
-4. Pessoas com deficiências visuais que necessitam dessa tecnologia, pessoas que gostariam de ouvir um texto enquanto fazem outra coisa, pessoas que estão aprendendo um idioma e gostariam de ter uma praticidade na hora de aprender uma pronúncia;
+### 2. A razão ou justificativa para esta demanda:
 
-5. O software deve ser personalizável e capaz de ler a tela e os textos em todos aplicativos, sites e tipos de documentos, com a pronúncia adequada ao idioma escolhido;
+A demanda surge da necessidade de tornar o processo de compra de ingressos mais conveniente, rápido e transparente para os consumidores. Com a crescente popularidade de eventos culturais, esportivos e de entretenimento, há uma oportunidade significativa para uma plataforma online que simplifique e melhore a experiência de compra de ingressos.
 
-6. Problemas com a pronúncia, falha ao ler algum documento, leitura rápida ou lenta demais;
+### 3. Descrição sucinta do produto de software que será produzido:
 
-![DesenvolvimentoDeSistemas](https://github.com/PedroHMFernandes/Desenvolvimento-de-Sistemas/assets/134298800/d98138b0-d65f-4b4a-8eb2-eb8e3041a192)
+O produto será uma plataforma de compra de ingressos online, que permitirá aos usuários buscar eventos por categoria, data e localização, visualizar informações detalhadas sobre os eventos, incluindo preços e disponibilidade de ingressos, selecionar assentos específicos (se aplicável), efetuar o pagamento de forma segura e receber os ingressos eletronicamente ou em formato digital.
+
+### 4. Identificação dos clientes, usuários e demais envolvidos/impactados com o produto:
+
+Os clientes diretos são os promotores de eventos e as empresas de entretenimento que desejam vender ingressos online. Os usuários finais são os consumidores que procuram comprar ingressos para os eventos. Além disso, outras partes interessadas incluem empresas de cartão de crédito para processamento de pagamentos, empresas de segurança cibernética para garantir a segurança das transações e fornecedores de serviços de entrega de ingressos.
+
+### 5. Identificação dos principais critérios de qualidade para o produto:
+
+Usabilidade: A interface do usuário deve ser intuitiva e fácil de usar, facilitando a busca e a compra de ingressos.
+Confiabilidade: O sistema deve ser confiável, garantindo que os ingressos estejam disponíveis para compra quando anunciados e que os pagamentos sejam processados corretamente.
+Segurança: Deve-se garantir a segurança das transações financeiras e dos dados pessoais dos usuários.
+Disponibilidade: O sistema deve estar disponível 24 horas por dia, 7 dias por semana, para que os usuários possam comprar ingressos a qualquer momento.
+Desempenho: A plataforma deve ser capaz de lidar com picos de tráfego durante períodos de vendas concorridas, sem comprometer a velocidade ou a qualidade do serviço.
+
+### 6. Avaliação dos riscos:
+
+Não entrega: Existe o risco de não conseguir entregar os ingressos aos compradores a tempo do evento, o que pode resultar em insatisfação do cliente e danos à reputação da plataforma.
+Falhas técnicas: Problemas técnicos, como falhas no sistema de pagamento ou interrupções no site, podem prejudicar a experiência do usuário e afetar a confiança na plataforma.
+Desenvolvimento: Atrasos no desenvolvimento do software podem resultar em lançamento tardio no mercado, permitindo que concorrentes ganhem vantagem. Também há o risco de exceder o orçamento previsto para o projeto.
