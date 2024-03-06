@@ -15,11 +15,11 @@ Mesmo com a existência de plataformas de venda de ingressos online já consolid
 
 ### 2. A razão ou justificativa para esta demanda:
 
-A demanda surge da necessidade de tornar o processo de compra de ingressos mais conveniente, rápido e transparente para os consumidores. Com a crescente popularidade de eventos culturais, esportivos e de entretenimento, há uma oportunidade significativa para uma plataforma online que simplifique e melhore a experiência de compra de ingressos.
+A demanda surge da necessidade de tornar o processo de compra de ingressos mais conveniente, rápido e transparente para os consumidores. Com a perene demanda por eventos culturais, esportivos e de entretenimento, há uma oportunidade significativa para uma plataforma online que simplifique e melhore a experiência de compra de ingressos.
 
 ### 3. Descrição sucinta do produto de software que será produzido:
 
-O produto será uma plataforma de compra de ingressos online, que permitirá aos usuários buscar eventos por categoria, data e localização, visualizar informações detalhadas sobre os eventos, incluindo preços e disponibilidade de ingressos, selecionar assentos específicos (se aplicável), efetuar o pagamento de forma segura e receber os ingressos eletronicamente ou em formato digital.
+O produto será uma plataforma de compra de ingressos online, que permitirá aos usuários buscar eventos por categoria, data e localização, visualizar informações detalhadas sobre os eventos, incluindo preços e disponibilidade de ingressos, selecionar assentos específicos, efetuar o pagamento de forma segura e receber os ingressos em formato digital ou formato físico(se aplicável).
 
 ### 4. Identificação dos clientes, usuários e demais envolvidos/impactados com o produto:
 
