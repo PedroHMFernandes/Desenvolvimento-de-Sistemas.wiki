@@ -12,6 +12,7 @@ Luana Xin Yi Wu; RA: 10418571; E-mail: luanawu1201@gmail.com
 ### 1. O problema ou oportunidade percebida:
 
 Mesmo com a existência de plataformas de venda de ingressos online já consolidadas e disseminadas, ainda há oportunidades significativas para melhorias e inovações nesse mercado. A oportunidade percebida reside na possibilidade de oferecer uma experiência mais personalizada, conveniente e diferenciada para os usuários, superando as limitações e os pontos fracos das plataformas existentes. Isso pode incluir a introdução de novos recursos tecnológicos, aprimoramento da usabilidade, aumento da transparência nos preços e **taxas**. Essa oportunidade é impulsionada pela demanda contínua dos consumidores por entretenimento e eventos culturais, aliada ao avanço tecnológico e à crescente digitalização de diversos setores da sociedade.
+[Especificação_do_Caso_de_Uso.pdf](https://github.com/PedroHMFernandes/Desenvolvimento-de-Sistemas/files/14531115/Especificacao_do_Caso_de_Uso.pdf)
 
 ### 2. A razão ou justificativa para esta demanda:
 
@@ -38,3 +39,8 @@ Desempenho: A plataforma deve ser capaz de lidar com picos de tráfego durante p
 Não entrega: Existe o risco de não conseguir entregar os ingressos aos compradores a tempo do evento, o que pode resultar em insatisfação do cliente e danos à reputação da plataforma.
 Falhas técnicas: Problemas técnicos, como falhas no sistema de pagamento ou interrupções no site, podem prejudicar a experiência do usuário e afetar a confiança na plataforma.
 Desenvolvimento: Atrasos no desenvolvimento do software podem resultar em lançamento tardio no mercado, permitindo que concorrentes ganhem vantagem. Também há o risco de exceder o orçamento previsto para o projeto.
+
+
+***
+## Especificação do Caso de Uso.
+[Especificação_do_Caso_de_Uso.pdf](https://github.com/PedroHMFernandes/Desenvolvimento-de-Sistemas/files/14531118/Especificacao_do_Caso_de_Uso.pdf)
