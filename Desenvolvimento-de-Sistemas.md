@@ -40,6 +40,8 @@ Não entrega: Existe o risco de não conseguir entregar os ingressos aos comprad
 Falhas técnicas: Problemas técnicos, como falhas no sistema de pagamento ou interrupções no site, podem prejudicar a experiência do usuário e afetar a confiança na plataforma.
 Desenvolvimento: Atrasos no desenvolvimento do software podem resultar em lançamento tardio no mercado, permitindo que concorrentes ganhem vantagem. Também há o risco de exceder o orçamento previsto para o projeto.
 
+***
+## Diagrama do Caso de Uso
 
 ***
 ## Especificação do Caso de Uso
