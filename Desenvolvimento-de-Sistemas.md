@@ -7,7 +7,7 @@ David Pan; RA: 10417694; E-mail: 42303885@mackenzista.com.br
 
 Luana Xin Yi Wu; RA: 10418571; E-mail: luanawu1201@gmail.com
 
-## Plataforma de compra de ingressos online.
+## Plataforma de compra de ingressos online
 
 ### 1. O problema ou oportunidade percebida:
 
@@ -42,5 +42,5 @@ Desenvolvimento: Atrasos no desenvolvimento do software podem resultar em lança
 
 
 ***
-## Especificação do Caso de Uso.
+## Especificação do Caso de Uso
 [Especificação_do_Caso_de_Uso.pdf](https://github.com/PedroHMFernandes/Desenvolvimento-de-Sistemas/files/14531118/Especificacao_do_Caso_de_Uso.pdf)
