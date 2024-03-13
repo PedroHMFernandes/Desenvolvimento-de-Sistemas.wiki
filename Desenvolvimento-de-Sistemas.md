@@ -42,7 +42,6 @@ Desenvolvimento: Atrasos no desenvolvimento do software podem resultar em lança
 
 ***
 ## Diagrama do Caso de Uso
-
-***
+...
 ## Especificação do Caso de Uso
 [Especificação_do_Caso_de_Uso.pdf](https://github.com/PedroHMFernandes/Desenvolvimento-de-Sistemas/files/14531118/Especificacao_do_Caso_de_Uso.pdf)
