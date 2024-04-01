@@ -44,4 +44,57 @@ Desenvolvimento: Atrasos no desenvolvimento do software podem resultar em lança
 ![diagrama_de_caso_de_uso](https://github.com/PedroHMFernandes/Desenvolvimento-de-Sistemas/assets/134298800/4277e7ad-9e48-4df3-a938-932d464f3906)
 
 ## Especificação do Caso de Uso
-[Especificação_do_Caso_de_Uso.pdf](https://github.com/PedroHMFernandes/Desenvolvimento-de-Sistemas/files/14531118/Especificacao_do_Caso_de_Uso.pdf)
+**Identificador:** UC01
+
+**Nome:** Compra de Ingressos Online
+
+**Ator Primário:** Usuário (Cliente)
+
+**Sumário:** O sistema deve fornecer as informações necessárias para que o cliente 
+consiga comprar o ingresso.
+
+**Pré-condição:**
+1. O usuário está logado em sua conta ou realiza o cadastro na plataforma.
+2. O usuário deve ter acesso à internet.
+
+**Pós-condição:**
+1. Os ingressos adquiridos estão disponíveis para acesso conforme as instruções 
+fornecidas pelo sistema, assim como a nota fiscal.
+
+**Fluxo Principal:**
+1. O usuário navega pela plataforma para explorar os eventos disponíveis.
+2. O usuário utiliza filtros de busca para refinar sua pesquisa por categoria, data, 
+localização ou tipo de evento.
+3. O sistema exibe uma lista de eventos correspondentes aos critérios de busca 
+do usuário.
+4. O usuário seleciona um evento de interesse para visualizar mais detalhes.
+5. O sistema verifica a disponibilidade de ingressos.
+6. O sistema exibe informações detalhadas sobre o evento, incluindo data, hora, 
+localização, tipos de ingressos disponíveis e preço.
+7. O usuário seleciona o tipo de ingresso desejado e a quantidade.
+8. O sistema exibe um resumo do pedido, incluindo o total a ser pago e as opções 
+de entrega de ingressos.
+9. O usuário confirma o pedido e seleciona o método de pagamento.
+10. O sistema redireciona o usuário para uma página segura de pagamento, onde 
+ele insere os detalhes do cartão de crédito ou seleciona um método de 
+pagamento alternativo.
+11. O sistema processa o pagamento de e confirma a compra.
+12. O usuário recebe uma confirmação do pedido por e-mail e pela da plataforma.
+13. O ingresso do evento é enviado para o usuário, seja de forma física ou digital.
+
+**Fluxo Alternativo 1: O usuário foi redirecionado para a página de um evento 
+através de outros sites ou hiperlinks.**
+1. O sistema solicita o login ou cadastro caso o usuário não esteja logado.
+2. O sistema vai para o passo 5 do fluxo principal.
+
+**Fluxo Alternativo 2: O evento possuí cadeiras e setores.**
+1. O sistema verifica a disponibilidade dos setores e cadeiras e exibe para o 
+usuário.
+2. O usuário seleciona o setor(es) e a(s) cadeira(s).
+3. O sistema volta para o passo 8.
+
+[EspecificaçãodoCasodeUso.pdf](https://github.com/PedroHMFernandes/Desenvolvimento-de-Sistemas/files/14828405/EspecificacaodoCasodeUso.pdf)
+
+## Diagrama de Classes
+![image](https://github.com/PedroHMFernandes/Desenvolvimento-de-Sistemas/assets/134298800/30e4a9ea-bdb2-49d8-bd7b-aea9aca2bfd4)
+
