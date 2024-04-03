@@ -96,5 +96,4 @@ usuário.
 [EspecificaçãodoCasodeUso.pdf](https://github.com/PedroHMFernandes/Desenvolvimento-de-Sistemas/files/14828405/EspecificacaodoCasodeUso.pdf)
 
 ## Diagrama de Classes
-![image](https://github.com/PedroHMFernandes/Desenvolvimento-de-Sistemas/assets/134298800/30e4a9ea-bdb2-49d8-bd7b-aea9aca2bfd4)
-
+![image](https://github.com/PedroHMFernandes/Desenvolvimento-de-Sistemas/assets/134298800/c825ef98-fd12-441c-ad2e-e561de980961)
