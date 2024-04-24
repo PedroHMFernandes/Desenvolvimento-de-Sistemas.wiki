@@ -97,3 +97,6 @@ usuário.
 
 ## Diagrama de Classes
 ![image](https://github.com/PedroHMFernandes/Desenvolvimento-de-Sistemas/assets/134298800/c825ef98-fd12-441c-ad2e-e561de980961)
+
+## Diagrama de Sequência
+![image](https://github.com/PedroHMFernandes/Desenvolvimento-de-Sistemas/assets/134298800/ca51cc2a-21f9-41dc-8ed6-71b51cd23e1a)
