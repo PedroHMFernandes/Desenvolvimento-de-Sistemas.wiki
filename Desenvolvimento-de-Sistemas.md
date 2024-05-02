@@ -100,3 +100,6 @@ usuário.
 
 ## Diagrama de Sequência
 ![image](https://github.com/PedroHMFernandes/Desenvolvimento-de-Sistemas/assets/134298800/ca51cc2a-21f9-41dc-8ed6-71b51cd23e1a)
+
+## Diagrama de Atividade
+![image](https://github.com/PedroHMFernandes/Desenvolvimento-de-Sistemas/assets/134298800/be00b465-145f-4f49-8b24-3a1de4093db4)
