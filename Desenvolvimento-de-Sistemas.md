@@ -103,3 +103,6 @@ usuário.
 
 ## Diagrama de Atividade
 ![image](https://github.com/PedroHMFernandes/Desenvolvimento-de-Sistemas/assets/134298800/be00b465-145f-4f49-8b24-3a1de4093db4)
+
+## Diagrama de Transição de Estados
+![image](https://github.com/PedroHMFernandes/Desenvolvimento-de-Sistemas/assets/134298800/56af68a4-4e08-4627-8413-bd114b8303d9)
